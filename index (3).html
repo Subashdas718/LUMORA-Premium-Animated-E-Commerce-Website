@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMORA – Discover Your Everyday Style</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style (1).css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">LUMORA<i></i></a>
+  <nav class="links" id="links">
+    <a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About</a>
+  </nav>
+  <div class="actions">
+    <button class="icon-btn" id="searchToggle" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="icon-btn" id="wishBtn" aria-label="Wishlist"><i class="fa-solid fa-heart"></i><b id="wishCount">0</b></button>
+    <button class="icon-btn" id="cartBtn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><b id="cartCount">0</b></button>
+    <button class="icon-btn menu" id="menuBtn" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="orb o1" data-depth="0.05"></div>
+  <div class="orb o2" data-depth="0.08"></div>
+  <div class="ring r1" data-depth="0.1"></div>
+  <div class="ring r2" data-depth="0.06"></div>
+  <div class="shape cube" data-depth="0.12"></div>
+  <div class="shape tri" data-depth="0.09"></div>
+  <div class="hero-copy">
+    <span class="chip">New season · Free delivery over ₹500</span>
+    <h1>Find Your Next Everyday Essential.</h1>
+    <p>Thoughtfully selected essentials that bring style, simplicity and personality to your everyday life.</p>
+    <div class="cta">
+      <a href="#shop" class="btn primary">Explore Collection</a>
+      <a href="#why" class="btn ghost">Discover More</a>
+    </div>
+  </div>
+  <div class="hero-stage" id="stage">
+    <div class="float main" data-speed="-0.06" data-depth="18"><img data-pid="1" alt="Featured watch"><span class="tag t1">Bestseller</span></div>
+    <div class="float s1" data-speed="0.05" data-depth="34"><img data-pid="2" alt="Headphones"></div>
+    <div class="float s2" data-speed="-0.1" data-depth="26"><img data-pid="3" alt="Sunglasses"></div>
+    <div class="float s3" data-speed="0.09" data-depth="40"><img data-pid="4" alt="Backpack"><span class="tag t2">−20% today</span></div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="sec" id="collections">
+  <h2 class="title reveal">Collections, arranged by how you live.</h2>
+  <div class="coll-grid" id="collGrid"></div>
+</section>
+
+<!-- SHOP -->
+<section class="sec" id="shop">
+  <h2 class="title reveal">Shop the catalogue</h2>
+  <div class="toolbar reveal">
+    <div class="filters" id="filters"></div>
+    <label class="search"><i class="fa-solid fa-magnifying-glass"></i><input id="searchInput" type="search" placeholder="Search products by name"></label>
+  </div>
+  <div class="grid" id="productGrid"></div>
+  <p class="empty" id="emptyMsg" hidden>No products match that search. Try another name or choose All Products.</p>
+</section>
+
+<!-- TRENDING -->
+<section class="sec" id="trending">
+  <h2 class="title reveal">Trending right now</h2>
+  <div class="grid trend" id="trendGrid"></div>
+</section>
+
+<!-- OFFER -->
+<section class="offer reveal">
+  <div class="orb o3"></div><div class="ring r3"></div>
+  <h2>Winter edit: 20% off the first order.</h2>
+  <p>Use code <strong>LUMORA20</strong> at checkout. Demo code for this practice project.</p>
+  <a href="#shop" class="btn light">Shop the edit</a>
+</section>
+
+<!-- WHY -->
+<section class="sec" id="why">
+  <h2 class="title reveal">Why choose LUMORA?</h2>
+  <div class="why">
+    <div class="reveal"><i class="fa-solid fa-gem"></i><h3>Premium Quality</h3><p>Materials we would use ourselves.</p></div>
+    <div class="reveal"><i class="fa-solid fa-hand-holding-heart"></i><h3>Carefully Selected Products</h3><p>A short list, chosen piece by piece.</p></div>
+    <div class="reveal"><i class="fa-solid fa-bolt"></i><h3>Simple Shopping Experience</h3><p>Find it, add it, check out in a minute.</p></div>
+    <div class="reveal"><i class="fa-solid fa-face-smile"></i><h3>Customer Satisfaction</h3><p>Easy returns and friendly help.</p></div>
+  </div>
+</section>
+
+<!-- ABOUT + NEWSLETTER -->
+<section class="sec news" id="about">
+  <div class="reveal">
+    <h2 class="title">About LUMORA</h2>
+    <p class="about">LUMORA is a lifestyle and accessories store for people who prefer fewer, better things. We pick pieces that look good, last, and fit into an ordinary day.</p>
+  </div>
+  <form class="reveal" id="newsForm" novalidate>
+    <h3>Get new arrivals first</h3>
+    <div class="row"><input id="newsEmail" type="email" placeholder="you@example.com" aria-label="Email address"><button class="btn primary">Subscribe</button></div>
+    <small id="newsMsg" role="status"></small>
+  </form>
+</section>
+</main>
+
+<footer>
+  <div><a href="#home" class="logo">LUMORA<i></i></a><p>Discover Your Everyday Style. Premium lifestyle and accessories.</p>
+    <div class="social"><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a></div></div>
+  <div><h4>Navigate</h4><a href="#home">Home</a><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">About</a></div>
+  <div><h4>Shop</h4><div id="footCats"></div></div>
+  <p class="copy">© 2026 LUMORA. A demo store built as a practice project.</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<!-- Cart drawer -->
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="d-head"><h3>Your cart</h3><button class="icon-btn close" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="d-body" id="cartItems"></div>
+  <div class="d-foot" id="cartFoot"></div>
+</aside>
+
+<!-- Wishlist drawer -->
+<aside class="drawer" id="wishDrawer" aria-label="Wishlist">
+  <div class="d-head"><h3>Saved for later</h3><button class="icon-btn close" data-close aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+  <div class="d-body" id="wishItems"></div>
+</aside>
+
+<!-- Quick view / checkout / mobile search modals -->
+<div class="modal" id="quickModal" role="dialog" aria-modal="true"><div class="box" id="quickBox"></div></div>
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true"><div class="box" id="checkoutBox"></div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
