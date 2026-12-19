@@ -2,6 +2,8 @@
 
 **Discover Your Everyday Style.**
 
+[View the live website](https://subashdas718.github.io/LUMORA-Premium-Animated-E-Commerce-Website/)
+
 LUMORA is a modern, responsive and interactive e-commerce website developed as part of **InternCircle Project 05 – Full Stack Web Development**.
 
 The website provides a premium shopping experience with beautiful UI/UX design, animated product showcases, floating 3D-style objects, smooth parallax effects and a fully functional shopping cart.
